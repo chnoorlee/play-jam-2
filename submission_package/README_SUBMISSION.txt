@@ -3,7 +3,7 @@
 
 主题 Theme:       FATE / 缘
 团队 Team:        李永志 · 李笑涵 · 黄子婧 · 李沐彤
-原作 Original:    Maker Jackie
+原版发布 Original release: Maker Jackie
 参赛方案 Format:  Option 2 — 2–3 页文档 + 10–15 分钟可玩 Demo
 试玩 Demo:        https://chnoorlee.github.io/chaoshan-little-planet/
 代码仓库 Code:    https://github.com/chnoorlee/play-jam-2

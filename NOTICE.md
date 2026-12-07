@@ -2,11 +2,15 @@
 
 本仓库包含《潮汕小星球｜正月回老家，把英歌队喊齐》的构建产物。
 
-## 原作
+## 原版发布
 
-- 制作：**Maker Jackie**
+- 原版作者：**Maker Jackie**
 - B 站：mid `39823137` · <https://space.bilibili.com/39823137>
 - 发布页：<https://www.bilibili.com/toy/chaoshan/index.html>
+
+## Game Jam Edition
+
+- 制作：**李永志 · 李笑涵 · 黄子婧 · 李沐彤**
 
 ## 美术与建模
 

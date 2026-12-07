@@ -1,10 +1,9 @@
-# 本地运行产物
+# 本地运行与开发产物
 server.log
-smoke.png
 __pycache__/
 *.pyc
 
-# 工具与依赖
+# 依赖
 node_modules/
 .venv/
 venv/
@@ -12,14 +11,3 @@ venv/
 # 系统文件
 .DS_Store
 Thumbs.db
-
-# 提交材料草稿（最终版在 docs/submission/）
-docs/_draft/
-
-# 截图与调试产物（docs/media 为提交用图，保留）
-shot_*.png
-diag_*.png
-test_out.txt
-
-# 提交材料构建中间产物
-docs/submission/_build/

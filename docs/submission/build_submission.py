@@ -89,6 +89,10 @@ def make_assets() -> dict[str, Path]:
     for c in cards:
         assets[f"card_{c}"] = save_jpg(ROOT / "cards" / f"{c}.webp", BUILD / f"card_{c}.jpg", width=360, quality=88)
 
+    # 手写签名
+    for name in TEAM_MEMBERS:
+        assets[f"sig_{name}"] = DOCS / "media" / "signatures" / f"{name}.png"
+
     # 二维码
     qr = qrcode.QRCode(version=None, box_size=12, border=2)
     qr.add_data(URL)
@@ -316,10 +320,13 @@ blockquote .src { display: block; margin-top: 2mm; font: 700 6.8pt/1.4 "Segoe UI
 .ai ul { margin: 1.5mm 0 0; padding-left: 4.5mm; font-size: 8.4pt; line-height: 1.55; color: var(--soft); }
 .ai li { margin-bottom: 1.2mm; }
 .ai .callout { margin-top: 3.5mm; padding: 3.5mm 4mm; background: rgba(162,51,39,.06); border-left: 2.5pt solid var(--red); font-size: 8.6pt; line-height: 1.55; color: var(--soft); }
-.sign { margin-top: 5mm; border-top: 1.2pt solid var(--ink); padding-top: 3mm; }
-.sign .row { display: grid; grid-template-columns: 1fr 1fr 24mm; gap: 5mm; margin-bottom: 6mm; font: 8pt/1.4 "Segoe UI", Arial, sans-serif; color: var(--soft); }
-.sign .line { border-bottom: 1px solid var(--ink); height: 6mm; }
-.sign .name { font-size: 9.6pt; line-height: 1.3; color: var(--ink); letter-spacing: .04em; padding-bottom: 1.4mm; border-bottom: 1px solid var(--ink); }
+.sign { margin-top: 4mm; border-top: 1.2pt solid var(--ink); padding-top: 3mm; }
+.sign .row { display: grid; grid-template-columns: 1fr 1fr 24mm; gap: 5mm; margin-bottom: 2.5mm; align-items: end; font: 8pt/1.4 "Segoe UI", Arial, sans-serif; color: var(--soft); }
+.sign .row > div { display: flex; flex-direction: column; justify-content: flex-end; }
+.sign .sig { height: 7mm; display: flex; align-items: flex-end; justify-content: center; }
+.sign .sig img { max-height: 8mm; max-width: 50mm; object-fit: contain; }
+.sign .line { border-bottom: 1px solid var(--ink); height: 2.5mm; }
+.sign .name { font-size: 9.4pt; line-height: 1.3; color: var(--ink); letter-spacing: .04em; padding-bottom: 1mm; border-bottom: 1px solid var(--ink); }
 .sign .lbl { font-size: 6.8pt; color: var(--dim); letter-spacing: .1em; text-transform: uppercase; }
 """
 
@@ -481,11 +488,12 @@ def page_three_html(a: dict[str, Path]) -> str:
 """
 
 
-def ai_html() -> str:
+def ai_html(a: dict[str, Path]) -> str:
     sig_rows = "".join(
         '<div class="row">'
         f'<div><div class="name">{name}</div><div class="lbl">Team member · name</div></div>'
-        '<div><div class="line"></div><div class="lbl">E-signature</div></div>'
+        f'<div><div class="sig"><img src="{img_data(a["sig_" + name])}" alt="Signature of {name}"></div>'
+        '<div class="line"></div><div class="lbl">E-signature</div></div>'
         f'<div><div class="name">{SIGN_DATE}</div><div class="lbl">Date</div></div>'
         '</div>'
         for name in TEAM_MEMBERS
@@ -558,13 +566,13 @@ def render(html: str, name: str, pdf_path: Path) -> None:
 def main() -> None:
     a = make_assets()
     submission = document_html([cover_html(a), page_two_html(a), page_three_html(a)])
-    ai = document_html([ai_html()])
+    ai = document_html([ai_html(a)])
 
     render(submission, "submission", OUT / "Chaoshan_Little_Planet_GameJam_Submission.pdf")
     render(ai, "ai_statement", OUT / "AI_Use_Statement.pdf")
 
     # 合并版：一次发送一个文件
-    combined = document_html([cover_html(a), page_two_html(a), page_three_html(a), ai_html()])
+    combined = document_html([cover_html(a), page_two_html(a), page_three_html(a), ai_html(a)])
     render(combined, "combined", OUT / "Chaoshan_Little_Planet_GameJam_Complete.pdf")
 
     print("built:")

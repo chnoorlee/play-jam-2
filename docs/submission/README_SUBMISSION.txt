@@ -17,8 +17,8 @@ FILES IN THIS PACKAGE
    3 pages: cover + 2-page game description (Option 2 format).
 
 2. AI_Use_Statement.pdf
-   1 page, with one signature line per team member.
-   Signature date: 2026.12.8.
+   1 page. The four team signatures are embedded, dated 2026.12.8.
+   Open the PDF and check that each signature is the right person's.
 
 3. Chaoshan_Little_Planet_GameJam_Complete.pdf
    All four pages in one file (cover + description + AI statement).
@@ -26,15 +26,15 @@ FILES IN THIS PACKAGE
 
 BEFORE YOU SEND
 ---------------
-[ ] Each team member e-signs the AI-Use Statement (date 2026.12.8).
+[ ] Check the four embedded signatures and names in AI_Use_Statement.pdf.
 [ ] Open the demo link and play for 1 minute to confirm it is live.
 [ ] Send ONE file (the Complete PDF, or this zip) to the address above.
 [ ] Suggested subject: Game Jam Submission — Chaoshan Little Planet — Team
 
 NOTES
 -----
-- The demo is a static WebGL build hosted on GitHub Pages. No install needed.
+- The demo is a static WebGL build hosted from this GitHub repository.
 - Chinese and English are both available; the demo defaults to the browser language.
-- AI use is disclosed in the AI-Use Statement, including Codex concept art,
-  local Hunyuan3D prop generation, and Claude assistance on the Game Jam layer
-  and this document. All original credits remain in the game's Credits screen.
+- AI use is disclosed in the AI-Use Statement: Codex concept art, local Hunyuan3D
+  prop generation, and Claude assistance on the Game Jam layer and this document.
+  Original credits remain in the game's Credits screen.

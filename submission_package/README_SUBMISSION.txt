@@ -11,20 +11,24 @@
 
 【发送哪个文件】
 推荐直接发送这一个附件（one file）：
-  Chaoshan_Little_Planet_GameJam_Complete.zip
+  Chaoshan_Little_Planet_GameJam_Submission.zip
 压缩包内含：
-  - Chaoshan_Little_Planet_GameJam_Complete.pdf
-    4 页：封面（标题 / 团队 / 主题）+ 2 页游戏说明 + 1 页已签名 AI 声明
+  - Chaoshan_Little_Planet_GameJam_Submission.pdf
+    3 页：封面（标题 / 团队 / 主题）+ 2 页游戏说明
   - AI_Use_Statement.pdf
     1 页 AI 使用声明，四位成员手写签名已嵌入（日期 2026.12.8）
 
-如果评委更希望直接看 PDF，也可以只发：
-  Chaoshan_Little_Planet_GameJam_Complete.pdf
+这最贴合比赛要求：2–3 页文档 + 额外的 1 页 AI 声明，装在一个文件里。
+
+备选（如果你更喜欢单个 4 页合并 PDF）：
+  Chaoshan_Little_Planet_GameJam_Complete.zip
+  （内含 4 页 Complete PDF + 1 页 AI 声明）
 
 【文件说明】
-  Chaoshan_Little_Planet_GameJam_Complete.zip    一个文件提交包（推荐发送）
+  Chaoshan_Little_Planet_GameJam_Submission.zip  一个文件提交包（推荐发送）
+  Chaoshan_Little_Planet_GameJam_Complete.zip    备选：4 页合并版 + AI 声明
+  Chaoshan_Little_Planet_GameJam_Submission.pdf  3 页设计文档
   Chaoshan_Little_Planet_GameJam_Complete.pdf    4 页合并版
-  Chaoshan_Little_Planet_GameJam_Submission.pdf  3 页设计文档（单独版）
   AI_Use_Statement.pdf                           1 页 AI 声明（四位签名，2026.12.8）
   SUBMISSION_EMAIL.txt                           提交邮件正文（可直接复制）
 
@@ -44,10 +48,11 @@ Format:    Option 2 — 2–3 page document + 10–15 min playable demo
 Demo:      https://chnoorlee.github.io/chaoshan-little-planet/
 Code:      https://github.com/chnoorlee/play-jam-2
 
-Send ONE file: Chaoshan_Little_Planet_GameJam_Complete.zip
+Send ONE file: Chaoshan_Little_Planet_GameJam_Submission.zip
 The zip contains:
-  - Chaoshan_Little_Planet_GameJam_Complete.pdf (4 pages: cover + 2-page description + signed AI-use statement)
+  - Chaoshan_Little_Planet_GameJam_Submission.pdf (3 pages: cover + 2-page description)
   - AI_Use_Statement.pdf (signed one-page statement)
+Alternative: Chaoshan_Little_Planet_GameJam_Complete.zip (4-page combined PDF + AI statement).
 
 Deadline:  10 December 2026, 5:00 pm · xukediebian@gmail.com
 Subject:   Game Jam Submission — Chaoshan Little Planet — Team

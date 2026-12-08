@@ -5483,7 +5483,7 @@ With a little fish and shrimp, it warms you to the bottom.`}},IF={shaguozhou:`mo
           <button class="text-button new-journey-button" type="button" hidden data-copy="newJourney"></button>
         </div>
       </div>
-      <footer class="intro-footer"><button class="text-button credits-open" type="button" data-copy="credits"></button><span class="dot">·</span><span data-copy="madeWith"></span>${jI?`<span class="dot">·</span><button class="text-button toy-author" type="button" data-copy="authorSpace"></button>`:``}</footer>
+      <footer class="intro-footer"><button class="text-button credits-open" type="button" data-copy="credits"></button><span class="dot">·</span><span data-copy="madeWith"></span></footer>
     </section>
 
     <div class="bubbles" aria-live="polite"></div>
@@ -5630,7 +5630,7 @@ With a little fish and shrimp, it warms you to the bottom.`}},IF={shaguozhou:`mo
         <p data-copy="creditsAudio"></p>
         <p data-copy="creditsFiction"></p>
         <p class="credits-inspired" data-copy-inspired="creditsInspired"></p>
-        ${jI?`<p><button class="paper-button toy-author" type="button" data-copy="authorMore"></button></p>`:``}
+        
       </div>
     </section>
 
@@ -5650,7 +5650,7 @@ With a little fish and shrimp, it warms you to the bottom.`}},IF={shaguozhou:`mo
           <button class="paper-button photo-save" type="button" data-story="end.photo"></button>
           <button class="paper-button chapter-continue" type="button" data-story="end.walk"></button>
           <button class="text-button chapter-restart" type="button" data-story="end.restart"></button>
-          ${jI?`<button class="text-button toy-author" type="button" data-copy="authorMore"></button>`:``}
+          
         </div>
         ${jI?`<section class="toy-board-host chapter-board" aria-live="polite"></section>`:``}
       </div>

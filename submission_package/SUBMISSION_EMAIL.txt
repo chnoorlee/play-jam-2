@@ -1,0 +1,29 @@
+To: xukediebian@gmail.com
+Subject: Game Jam Submission — Chaoshan Little Planet — Team
+
+Dear Game Jam Organizers,
+
+We are pleased to submit our entry for the 2026 Wenzhou-Kean Game Lab Game Jam, Option 2 (2–3 page document + 10–15 minute playable demo).
+
+Game:  Chaoshan Little Planet (潮汕小星球)
+Theme: Fate / 缘
+Team:  李永志 · 李笑涵 · 黄子婧 · 李沐彤
+
+Chaoshan Little Planet is a 10–15 minute narrative exploration game set on a hand-built miniature planet. On the first day of the lunar year, the player is A-di, who must call the six members of the kids' yingge troupe back together before dark — the night before the troupe's lead drummer leaves for Shenzhen. Fate is structural rather than decorative: the six friends are scattered, the day is a countdown, and the Game Jam Edition turns the save file into six threads that light up as each friend returns. When the sixth lights, the panel reads 缘圆 / FULL CIRCLE.
+
+Playable demo (browser, no install, Chinese/English):
+https://chnoorlee.github.io/chaoshan-little-planet/
+
+Attached as one file: Chaoshan_Little_Planet_GameJam_Complete.zip
+It contains:
+- Chaoshan_Little_Planet_GameJam_Complete.pdf — 4 pages: cover with title/team/theme, 2-page game description, and the signed one-page AI-use statement.
+- AI_Use_Statement.pdf — the signed one-page statement.
+
+The AI-use statement lists all generative-AI use (OpenAI Codex concept sketches, local open-source Hunyuan3D prop meshes, and Claude assistance on the Game Jam layer and this document) and is e-signed by all four team members, dated 2026.12.8.
+
+Thank you for your consideration.
+
+Sincerely,
+李永志 · 李笑涵 · 黄子婧 · 李沐彤
+Wenzhou-Kean University
+Contact: 1337958@wku.edu.cn

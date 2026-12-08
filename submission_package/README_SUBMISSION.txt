@@ -11,20 +11,28 @@
 
 【发送哪个文件】
 推荐直接发送这一个附件（one file）：
+  Chaoshan_Little_Planet_GameJam_Complete.zip
+压缩包内含：
+  - Chaoshan_Little_Planet_GameJam_Complete.pdf
+    4 页：封面（标题 / 团队 / 主题）+ 2 页游戏说明 + 1 页已签名 AI 声明
+  - AI_Use_Statement.pdf
+    1 页 AI 使用声明，四位成员手写签名已嵌入（日期 2026.12.8）
+
+如果评委更希望直接看 PDF，也可以只发：
   Chaoshan_Little_Planet_GameJam_Complete.pdf
-共 4 页：封面 + 2 页游戏说明 + 1 页已签名的 AI 使用声明。
 
 【文件说明】
-  Chaoshan_Little_Planet_GameJam_Complete.pdf    4 页合并版（发送这个）
+  Chaoshan_Little_Planet_GameJam_Complete.zip    一个文件提交包（推荐发送）
+  Chaoshan_Little_Planet_GameJam_Complete.pdf    4 页合并版
   Chaoshan_Little_Planet_GameJam_Submission.pdf  3 页设计文档（单独版）
-  AI_Use_Statement.pdf                           1 页 AI 声明
-                                                 （四位成员手写签名已嵌入，日期 2026.12.8）
-  Chaoshan_Little_Planet_GameJam_Package.zip     以上文件的压缩包（备用）
+  AI_Use_Statement.pdf                           1 页 AI 声明（四位签名，2026.12.8）
+  SUBMISSION_EMAIL.txt                           提交邮件正文（可直接复制）
 
 【发送前检查】
-  [x] 封面已写团队名与主题 FATE / 缘
+  [x] 封面已写游戏标题、团队名与主题 FATE / 缘（主题在团队名下方）
+  [x] 方案 2：3 页设计文档（封面 + 2 页说明）
+  [x] 10–15 分钟 Demo 链接可正常游玩
   [x] 四份手写签名已嵌入 AI 声明（2026.12.8）
-  [x] Demo 链接可正常游玩
   [ ] 用你的邮箱在 2026-12-10 17:00 前发送
   [ ] 建议邮件主题：Game Jam Submission — Chaoshan Little Planet — Team
 
@@ -35,8 +43,12 @@ Team:      李永志 · 李笑涵 · 黄子婧 · 李沐彤
 Format:    Option 2 — 2–3 page document + 10–15 min playable demo
 Demo:      https://chnoorlee.github.io/chaoshan-little-planet/
 Code:      https://github.com/chnoorlee/play-jam-2
-Send ONE file: Chaoshan_Little_Planet_GameJam_Complete.pdf
-The complete PDF contains the 3-page design document and the signed one-page AI-use statement.
+
+Send ONE file: Chaoshan_Little_Planet_GameJam_Complete.zip
+The zip contains:
+  - Chaoshan_Little_Planet_GameJam_Complete.pdf (4 pages: cover + 2-page description + signed AI-use statement)
+  - AI_Use_Statement.pdf (signed one-page statement)
+
 Deadline:  10 December 2026, 5:00 pm · xukediebian@gmail.com
 Subject:   Game Jam Submission — Chaoshan Little Planet — Team
 

@@ -4,7 +4,6 @@
 **2026 Wenzhou-Kean Game Lab Game Jam** 参赛项目，主题 **FATE / 缘**。
 
 - 团队：**李永志 · 李笑涵 · 黄子婧 · 李沐彤**
-- 原版发布：**Maker Jackie**（B站 Toy；来源记录见 NOTICE.md）
 - 试玩 Demo：<https://chnoorlee.github.io/chaoshan-little-planet/>
 - 代码仓库：<https://github.com/chnoorlee/play-jam-2>
 
